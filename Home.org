@@ -1,0 +1,7 @@
+All for One is a Hugo theme built with Halfmoon that intends to cover several use cases of a personal website - namely that of a blog, resume, and portfolio.
+
+* Getting Started
+** Installation
+#+begin_src bash
+git submodule add https://github.com/jhilker1/hugo-all-for-one.git themes/all-for-one
+#+end_src
