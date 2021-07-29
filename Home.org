@@ -2,6 +2,13 @@ All for One is a Hugo theme built with Halfmoon that intends to cover several us
 
 * Getting Started
 ** Installation
+Installing All For One to your Hugo site is easy. Run this command:
 #+begin_src bash
 git submodule add https://github.com/jhilker1/hugo-all-for-one.git themes/all-for-one
+#+end_src
+
+** Updating
+Updating is just as easy as installing:
+#+begin_src bash
+git submodule update --remote --merge
 #+end_src
