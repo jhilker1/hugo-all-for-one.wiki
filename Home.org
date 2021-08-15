@@ -2,13 +2,44 @@ All for One is a Hugo theme built with Halfmoon that intends to cover several us
 
 * Getting Started
 ** Installation
-Installing All For One to your Hugo site is easy. Run this command:
+Installing All For One to your Hugo site is easy. Run this command from your site's base directory:
 #+begin_src bash
 git submodule add https://github.com/jhilker1/hugo-all-for-one.git themes/all-for-one
+#+end_src
+
+In case you want to do more customizationm you can also clone the repo, though installation as a submodule is recommended:
+#+begin_src bash
+git clone https://github.com/jhilker1/hugo-all-for-one.git themes/all-for-one
 #+end_src
 
 ** Updating
 Updating is just as easy as installing:
 #+begin_src bash
 git submodule update --remote --merge
+#+end_src
+
+* Enabling Features
+** Dark Mode
+- set =params.themePref= to "dark" in your site's =config.toml=.
+#+begin_src toml
+[params]
+...
+themePref = "dark"
+#+end_src
+
+** Comments
+To enable comments for your site, you will need to set =params.commentSrc= in your site's =config.toml=.
+#+begin_src toml
+[params]
+...
+commentSrc = "utterances"
+#+end_src
+*** Disqus
+To enable disqus comments, you will need to set =commentSrc= to "disqus" and =disqusShortname= in your site's config file.
+#+begin_src toml
+...
+disqusShortname = "some-cool-name"
+...
+[params]
+commentSrc = "disqus"
 #+end_src
