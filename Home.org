@@ -23,7 +23,6 @@ git submodule update --remote --merge
 - set =params.themePref= to "dark" in your site's =config.toml=.
 #+begin_src toml
 [params]
-...
 themePref = "dark"
 #+end_src
 
@@ -31,15 +30,12 @@ themePref = "dark"
 To enable comments for your site, you will need to set =params.commentSrc= in your site's =config.toml=.
 #+begin_src toml
 [params]
-...
 commentSrc = "utterances"
 #+end_src
 *** Disqus
 To enable disqus comments, you will need to set =commentSrc= to "disqus" and =disqusShortname= in your site's config file.
 #+begin_src toml
-...
 disqusShortname = "some-cool-name"
-...
 [params]
 commentSrc = "disqus"
 #+end_src

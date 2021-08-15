@@ -1,1 +1,22 @@
-* TODO Test
+* Front Matter
+By default, All For One uses front-matter in your =resume.md= (or =resume.org=) file for skills, soft skills, and interests. It also uses front matter for contact information - however, if you wanted to hide that contact information, you could override the partial in =layouts/partials/components/resume/contact.html=. Here's what it looks like in an example resume in markdown:
+
+#+begin_src markdown
+---
+location: New York, NY
+phone: 012-345-6789
+email: jsmith@example.com
+interests: ["Snowboarding", "Hockey", "Guitar", "Bass"]
+skills: ["Python", "Git", "HTML/CSS","NodeJS"] 
+soft_skills: ["Communication", "Leadership", "Problem Solving", "Adaptability"]
+---
+#+end_src
+
+* The Actual Resume
+All for One provides you with a shortcode, =resume/exp=, to use in your resume like so:
+
+#+begin_src markdown
+{{< resume/exp name="Job Title" place="Company" city="City, ST" start="01 Jan 1970">}} 
+talk about your job here
+{{< /resume/exp >}}
+#+end_src
